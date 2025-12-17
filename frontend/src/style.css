@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #181818;
+    color: #fff;
+    padding: 20px;
+}
+
+.panel {
+    display: none;
+}
+
+.panel.active {
+    display: block;
+}
+
+#master-pass-panel {
+    text-align: center;
+    margin-top: 100px;
+}
+
+#master-pass-panel h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+#master-pass-input {
+    padding: 10px;
+    width: 300px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.add-section {
+    background-color: #242424;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.add-section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.add-section input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 4px;
+    background-color: #333;
+    color: #fff;
+    font-size: 14px;
+}
+
+.add-section input:focus {
+    outline: 2px solid #4CAF50;
+}
+
+.pass-row {
+    display: flex;
+    gap: 10px;
+}
+
+.pass-row input {
+    flex: 1;
+}
+
+.list-section {
+    background-color: #242424;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.list-section h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.change-pass-btn {
+    background-color: #9C27B0;
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.change-pass-btn:hover {
+    background-color: #7B1FA2;
+}
+
+.backup-btn {
+    background-color: #FF9800;
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.backup-btn:hover {
+    background-color: #F57C00;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #444;
+}
+
+th {
+    background-color: #333;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #2a2a2a;
+}
+
+.action-btn {
+    margin-right: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.copy-account-btn {
+    background-color: #9C27B0;
+}
+
+.copy-account-btn:hover {
+    background-color: #7B1FA2;
+}
+
+.copy-btn {
+    background-color: #2196F3;
+}
+
+.copy-btn:hover {
+    background-color: #1976D2;
+}
+
+.delete-btn {
+    background-color: #f44336;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* 对话框样式 */
+.dialog-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.dialog-content {
+    background-color: #242424;
+    padding: 30px;
+    border-radius: 8px;
+    min-width: 400px;
+    max-width: 500px;
+}
+
+.dialog-content h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.dialog-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dialog-form input {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #333;
+    color: #fff;
+    font-size: 14px;
+}
+
+.dialog-form input:focus {
+    outline: 2px solid #4CAF50;
+}
+
+.dialog-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.dialog-buttons button {
+    flex: 1;
+}
+
+.cancel-btn {
+    background-color: #666;
+}
+
+.cancel-btn:hover {
+    background-color: #555;
+}

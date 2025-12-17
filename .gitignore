@@ -1,0 +1,34 @@
+# 构建输出
+build/bin
+*.exe
+*.app
+
+# 前端依赖和构建
+node_modules
+frontend/dist
+frontend/package-lock.json
+frontend/package.json.md5
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# 日志
+*.log
+
+# 临时文件
+*.tmp
+*.temp

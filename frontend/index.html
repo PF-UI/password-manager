@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>密码记录器</title>
+</head>
+<body>
+    <!-- 主密码设置面板 -->
+    <div id="master-pass-panel" class="panel active">
+        <h2>设置主密码</h2>
+        <input type="password" id="master-pass-input" placeholder="请设置主密码（用于加密所有密码）">
+        <button onclick="setMasterPass()">确认</button>
+    </div>
+
+    <!-- 主界面 -->
+    <div id="main-panel" class="panel">
+        <!-- 密码添加区域 -->
+        <div class="add-section">
+            <h3>添加新密码</h3>
+            <input type="text" id="title-input" placeholder="标题（如：GitHub）" required>
+            <input type="text" id="account-input" placeholder="账号/邮箱" required>
+            <div class="pass-row">
+                <input type="password" id="pass-input" placeholder="密码">
+                <button onclick="generatePass()">生成随机密码</button>
+            </div>
+            <input type="text" id="remark-input" placeholder="备注（可选）">
+            <button onclick="addPassword()">添加</button>
+        </div>
+
+        <!-- 密码列表区域 -->
+        <div class="list-section">
+            <div class="list-header">
+                <h3>密码列表</h3>
+                <div class="header-buttons">
+                    <button class="change-pass-btn" onclick="showChangePassDialog()">修改主密码</button>
+                    <button class="backup-btn" onclick="backupDatabase()">备份数据库</button>
+                </div>
+            </div>
+            <table id="password-table">
+                <thead>
+                    <tr>
+                        <th>标题</th>
+                        <th>账号</th>
+                        <th>备注</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="password-list"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 修改主密码对话框 -->
+    <div id="change-pass-dialog" class="dialog-overlay">
+        <div class="dialog-content">
+            <h3>修改主密码</h3>
+            <div class="dialog-form">
+                <input type="password" id="old-pass-input" placeholder="请输入当前主密码">
+                <input type="password" id="new-pass-input" placeholder="请输入新主密码">
+                <input type="password" id="confirm-pass-input" placeholder="请再次输入新主密码">
+                <div class="dialog-buttons">
+                    <button onclick="changeMasterPass()">确认修改</button>
+                    <button class="cancel-btn" onclick="hideChangePassDialog()">取消</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./src/main.js" type="module"></script>
+</body>
+</html>
